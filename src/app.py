@@ -1,5 +1,5 @@
 import streamlit as st
-from database import conectar_banco
+from src.database import conectar_banco
 
 # Configuração da página para ocupar mais espaço na tela
 st.set_page_config(page_title="Running Shelf", page_icon="🏃‍♂️", layout="wide")
